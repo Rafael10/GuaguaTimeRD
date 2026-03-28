@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>GuaguaTime RD</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO básico -->
+  <meta name="description" content="Simulador de rutas y costos del transporte público en RD">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- PWA -->
+  <link rel="manifest" href="data/manifest.json">
+  <meta name="theme-color" content="#2a9d8f">
+</head>
+
+<body>
+
+<header>
+  <h1>GuaguaTime RD</h1>
+  <nav>
+    <button id="favBtn" aria-label="Ver favoritos">Favoritos</button>
+  </nav>
+</header>
+
+<main>
+
+  <!-- CONTROLES -->
+  <section class="controls">
+    <button id="saveModeBtn">Modo Ahorro</button>
+    <button id="darkModeBtn">🌙 Modo Oscuro</button>
+    <button id="langBtn">EN/ES</button>
+  </section>
+
+  <!-- BUSCADOR -->
+  <section class="search">
+    <form id="routeForm">
+
+      <label for="origen">Origen</label>
+      <input 
+        type="text" 
+        id="origen" 
+        placeholder="Ej: Villa Mella"
+        autocomplete="off"
+        required
+      >
+
+      <label for="destino">Destino</label>
+      <input 
+        type="text" 
+        id="destino" 
+        placeholder="Ej: Gazcue"
+        autocomplete="off"
+        required
+      >
+
+      <button type="submit">Buscar rutas</button>
+
+    </form>
+  </section>
+
+  <!-- MINI MAPA -->
+  <section id="map" aria-label="Mapa de rutas">
+    <svg viewBox="0 0 300 200" width="100%">
+      
+      <!-- Líneas -->
+      <line x1="50" y1="100" x2="150" y2="50" stroke="black"/>
+      <line x1="150" y1="50" x2="250" y2="100" stroke="black"/>
+
+      <!-- Nodos -->
+      <circle cx="50" cy="100" r="6" fill="blue"/>
+      <circle cx="150" cy="50" r="6" fill="blue"/>
+      <circle cx="250" cy="100" r="6" fill="blue"/>
+
+      <!-- Labels -->
+      <text x="30" y="120">Villa Mella</text>
+      <text x="135" y="40">Centro</text>
+      <text x="230" y="120">Gazcue</text>
+
+    </svg>
+  </section>
+
+  <!-- ALERTAS -->
+  <section id="alerts" aria-live="polite"></section>
+
+  <!-- RESULTADOS -->
+  <section id="results" aria-live="polite"></section>
+
+</main>
+
+<footer>
+  <p>© 2026 GuaguaTime RD</p>
+</footer>
+
+<!-- JS -->
+<script type="module" src="js/main.js"></script>
+
+</body>
+</html>

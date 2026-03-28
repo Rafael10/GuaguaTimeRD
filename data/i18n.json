@@ -1,0 +1,12 @@
+{
+  "es": {
+    "origen": "Origen",
+    "destino": "Destino",
+    "buscar": "Buscar rutas"
+  },
+  "en": {
+    "origen": "Origin",
+    "destino": "Destination",
+    "buscar": "Search routes"
+  }
+}

@@ -1,0 +1,162 @@
+[
+  {
+    "origen": "villa mella",
+    "destino": "gazcue",
+    "tramos": [
+      { "tipo": "guagua", "tiempo_min": 35, "costo": 30 }
+    ],
+    "transbordos": 0
+  },
+  {
+    "origen": "la barquita",
+    "destino": "centro",
+    "tramos": [
+      { "tipo": "metro", "tiempo_min": 25, "costo": 20 }
+    ],
+    "transbordos": 0
+  },
+  {
+    "origen": "juan bosh",
+    "destino": "independencia",
+    "tramos": [
+      { "tipo": "carro publico", "tiempo_min": 40, "costo": 35 }
+    ],
+    "transbordos": 0
+  },
+  {
+    "origen": "herrera",
+    "destino": "maximo gomez",
+    "tramos": [
+      { "tipo": "guagua", "tiempo_min": 30, "costo": 25 }
+    ],
+    "transbordos": 0
+  },
+  {
+    "origen": "villa agricola",
+    "destino": "simon bolivar",
+    "tramos": [
+      { "tipo": "motoconcho", "tiempo_min": 20, "costo": 50 }
+    ],
+    "transbordos": 0
+  },
+  {
+    "origen": "sabana perdida",
+    "destino": "27 de febrero",
+    "tramos": [
+      { "tipo": "guagua", "tiempo_min": 45, "costo": 30 }
+    ],
+    "transbordos": 0
+  },
+  {
+    "origen": "alma rosa",
+    "destino": "alcarrizos",
+    "tramos": [
+      { "tipo": "carro publico", "tiempo_min": 35, "costo": 35 }
+    ],
+    "transbordos": 0
+  },
+  {
+    "origen": "ensanche ozama",
+    "destino": "charles de gaulle",
+    "tramos": [
+      { "tipo": "guagua", "tiempo_min": 25, "costo": 25 }
+    ],
+    "transbordos": 0
+  },
+  {
+    "origen": "los alcarrizos",
+    "destino": "centro",
+    "tramos": [
+      { "tipo": "guagua", "tiempo_min": 50, "costo": 40 }
+    ],
+    "transbordos": 0
+  },
+  {
+    "origen": "los alcarrizos",
+    "destino": "gazcue",
+    "tramos": [
+      { "tipo": "guagua", "tiempo_min": 60, "costo": 45 }
+    ],
+    "transbordos": 1
+  },
+  {
+    "origen": "cristo rey",
+    "destino": "cabraham lincoln",
+    "tramos": [
+      { "tipo": "carro publico", "tiempo_min": 20, "costo": 25 }
+    ],
+    "transbordos": 0
+  },
+  {
+    "origen": "cristo rey",
+    "destino": "gazcue",
+    "tramos": [
+      { "tipo": "motoconcho", "tiempo_min": 25, "costo": 60 }
+    ],
+    "transbordos": 0
+  },
+  {
+    "origen": "bella vista",
+    "destino": "centro",
+    "tramos": [
+      { "tipo": "guagua", "tiempo_min": 15, "costo": 20 }
+    ],
+    "transbordos": 0
+  },
+  {
+    "origen": "bella vista",
+    "destino": "gazcue",
+    "tramos": [
+      { "tipo": "carro publico", "tiempo_min": 20, "costo": 25 }
+    ],
+    "transbordos": 0
+  },
+  {
+    "origen": "naco",
+    "destino": "centro",
+    "tramos": [
+      { "tipo": "guagua", "tiempo_min": 10, "costo": 20 }
+    ],
+    "transbordos": 0
+  },
+  {
+    "origen": "naco",
+    "destino": "gazcue",
+    "tramos": [
+      { "tipo": "motoconcho", "tiempo_min": 15, "costo": 50 }
+    ],
+    "transbordos": 0
+  },
+  {
+    "origen": "piantini",
+    "destino": "centro",
+    "tramos": [
+      { "tipo": "guagua", "tiempo_min": 12, "costo": 20 }
+    ],
+    "transbordos": 0
+  },
+  {
+    "origen": "piantini",
+    "destino": "gazcue",
+    "tramos": [
+      { "tipo": "carro publico", "tiempo_min": 18, "costo": 25 }
+    ],
+    "transbordos": 0
+  },
+  {
+    "origen": "gazcue",
+    "destino": "villa mella",
+    "tramos": [
+      { "tipo": "guagua", "tiempo_min": 40, "costo": 30 }
+    ],
+    "transbordos": 0
+  },
+  {
+    "origen": "los mameyes",
+    "destino": "los mina",
+    "tramos": [
+      { "tipo": "carro publico", "tiempo_min": 35, "costo": 30 }
+    ],
+    "transbordos": 0
+  }
+]

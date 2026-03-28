@@ -1,0 +1,4 @@
+[
+  { "tipo": "lluvia", "tiempo_pct": 20, "costo_extra": 10 },
+  { "tipo": "hora_pico", "tiempo_pct": 30, "costo_extra": 5 }
+]
